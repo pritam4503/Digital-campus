@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Government Engineering College, Gopalganj">
+  <title>Contact Us | GEC Gopalganj</title>
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="institution-bar">
+      <a class="brand" href="home.html" aria-label="GEC Gopalganj home">
+        <img src="assets/images/college-logo.png" alt="Government Engineering College, Gopalganj logo">
+        <span class="brand-copy">
+          <strong>Government Engineering College, Gopalganj</strong>
+          <small>Department of Science, Technology and Technical Education, Government of Bihar</small>
+        </span>
+      </a>
+      <div class="header-tools" aria-label="Display options">
+        <button class="icon-button" id="decrease-font" type="button" aria-label="Decrease text size">A−</button>
+        <button class="icon-button" id="increase-font" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle contrast theme">◐</button>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><b class="sr-only">Menu</b></button>
+      <div class="nav-links" id="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About College</a>
+        <a href="dashboard.html">Student Dashboard</a>
+        <a href="notices.html">Notice Board</a>
+        <a href="events.html">Events &amp; Activities</a>
+        <a href="academics.html">Academic Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html" aria-current="page">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Government Engineering College, Gopalganj</p>
+        <h1 id="hero-title">Get in Touch With Us</h1>
+        <p class="tagline">We're Here to Help You.</p>
+        <p>Have a question, need information or want to connect with Government Engineering College, Gopalganj? Reach out through phone, email or our enquiry form.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact-information">Contact College</a>
+          <a class="button button-outline" href="#campus-map">Get Directions</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-information" id="contact-information" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="kicker">Reach the college</p>
+        <h2 id="contact-title">Contact Information</h2>
+        <p>Find the essential contact details and connect with our institution.</p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">⌖</span>
+          <h3>Visit Our Campus</h3>
+          <p>Get directions to Government Engineering College, Gopalganj.</p>
+          <address>At-Tola Sipaya, P.S.-Bishambharpur, Kuchaikote, District Gopalganj, Bihar – 841501, India.</address>
+          <a href="#campus-map">View campus location →</a>
+        </article>
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">☎</span>
+          <h3>Call Us</h3>
+          <p>Connect with the college using the official contact number.</p>
+          <a class="primary-detail" href="tel:+919334342394">9334342394</a>
+        </article>
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">@</span>
+          <h3>Email Us</h3>
+          <p>Send your queries and enquiries through email.</p>
+          <a class="primary-detail" href="mailto:gecgopalganj@gmail.com">gecgopalganj@gmail.com</a>
+        </article>
+      </div>
+
+      <dl class="institution-details">
+        <div><dt>College name</dt><dd>Government Engineering College, Gopalganj</dd></div>
+        <div><dt>Official website</dt><dd><a href="https://www.gecgopalganj.org/" target="_blank" rel="noopener">www.gecgopalganj.org</a></dd></div>
+        <div><dt>Contact number</dt><dd><a href="tel:+919334342394">9334342394</a></dd></div>
+        <div><dt>Email address</dt><dd><a href="mailto:gecgopalganj@gmail.com">gecgopalganj@gmail.com</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="enquiry" aria-labelledby="enquiry-title">
+      <div class="enquiry-copy">
+        <p class="kicker">Write to us</p>
+        <h2 id="enquiry-title">Send Us an Enquiry</h2>
+        <p>Have a question or need assistance? Fill out the form below and share your message with us.</p>
+        <div class="demo-note">This is a frontend demonstration form. It does not send or store enquiries on an official college server.</div>
+      </div>
+      <form id="enquiry-form" novalidate>
+        <div class="field">
+          <label for="full-name">Full Name</label>
+          <input id="full-name" name="fullName" type="text" placeholder="Enter your full name" required>
+          <small class="field-error" id="full-name-error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email address" required>
+          <small class="field-error" id="email-error"></small>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Enter the subject of your enquiry" required>
+          <small class="field-error" id="subject-error"></small>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+          <small class="field-error" id="message-error"></small>
+        </div>
+        <button class="submit-button" type="submit">Send Message</button>
+        <p class="form-success" id="form-success" role="status" hidden>Thank you for contacting Government Engineering College, Gopalganj. Your enquiry has been submitted successfully.</p>
+      </form>
+    </section>
+
+    <section class="map-section" id="campus-map" aria-labelledby="map-title">
+      <div class="section-heading">
+        <p class="kicker">Campus location</p>
+        <h2 id="map-title">Find Us on the Map</h2>
+        <p>Visit Government Engineering College, Gopalganj and explore our campus.</p>
+      </div>
+      <div class="map-address">
+        <div>
+          <strong>Government Engineering College, Gopalganj</strong>
+          <address>Tola Sipaya, Bishambharpur, Kuchaikote, Gopalganj, Bihar – 841501, India.</address>
+        </div>
+        <a class="directions-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tola%20Sipaya%2C%20Bishambharpur%2C%20Kuchaikote%2C%20Gopalganj%2C%20Bihar%20841501%2C%20India" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+      <div class="map-frame">
+        <iframe title="Map showing Government Engineering College, Gopalganj" src="https://www.google.com/maps?q=Tola%20Sipaya%2C%20Bishambharpur%2C%20Kuchaikote%2C%20Gopalganj%2C%20Bihar%20841501%2C%20India&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <section class="connect" aria-labelledby="connect-title">
+      <div>
+        <p class="kicker">Official channels</p>
+        <h2 id="connect-title">Stay Connected</h2>
+        <p>Stay informed about college updates, academic activities, events and important announcements through our official communication channels.</p>
+      </div>
+      <div class="social-platforms" aria-label="Official social media platforms">
+        <span>Facebook</span><span>Instagram</span><span>YouTube</span><span>LinkedIn</span>
+      </div>
+      <p class="social-note">Official profile links are not shown until verified college URLs are available.</p>
+    </section>
+
+    <section class="final-message" aria-labelledby="final-title">
+      <p class="kicker">We welcome your questions</p>
+      <h2 id="final-title">We Look Forward to Hearing From You!</h2>
+      <p>Whether you are a prospective student, parent, visitor or academic partner, Government Engineering College, Gopalganj welcomes your questions and enquiries. Feel free to connect with us.</p>
+      <strong>Government Engineering College, Gopalganj</strong>
+      <span>Connecting People. Building Futures.</span>
+    </section>
+  </main>
+  <footer>Government Engineering College, Gopalganj</footer>
+  <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

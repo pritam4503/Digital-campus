@@ -1,0 +1,845 @@
+:root {
+    --navy: #082b50;
+    --blue: #115b91;
+    --gold: #d6a84b;
+    --ink: #1d2b3a;
+    --muted: #647181;
+    --paper: #f7f8fa;
+    --white: #fff
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    font-family: Segoe UI, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff
+}
+
+img {
+    display: block;
+    max-width: 100%
+}
+
+a {
+    text-decoration: none
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    z-index: 99;
+    background: white;
+    padding: .7rem
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0)
+}
+
+.institution-bar {
+    height: 86px;
+    padding: .6rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    color: var(--navy)
+}
+
+.brand img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column
+}
+
+.brand-copy strong {
+    font-family: Georgia, serif;
+    font-size: 1.05rem
+}
+
+.brand-copy small {
+    font-size: .68rem;
+    margin-top: .2rem
+}
+
+.header-tools {
+    display: flex;
+    gap: .35rem
+}
+
+.icon-button {
+    border: 1px solid #ccd5df;
+    background: white;
+    color: var(--navy);
+    height: 34px;
+    min-width: 34px;
+    border-radius: 3px
+}
+
+.main-nav {
+    height: 52px;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    position: relative
+}
+
+.nav-links {
+    height: 100%;
+    display: flex
+}
+
+.nav-links a {
+    height: 52px;
+    padding: 0 1.05rem;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: .86rem;
+    border-bottom: 3px solid transparent
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    background: #164b78;
+    border-bottom-color: var(--gold)
+}
+
+.dashboard-button {
+    color: white;
+    border: 1px solid #8ba2bb;
+    padding: .45rem .8rem;
+    font-size: .82rem
+}
+
+.menu-toggle {
+    display: none
+}
+
+.page-hero {
+    height: 420px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden
+}
+
+.page-hero>img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(4, 30, 58, .88), rgba(4, 30, 58, .58))
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    padding: 2rem
+}
+
+.hero-content p,
+.kicker {
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    font-size: .76rem;
+    font-weight: 700;
+    color: var(--gold)
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 3.1rem;
+    margin: .5rem 0 1rem
+}
+
+.hero-content span {
+    font-size: 1.15rem
+}
+
+.section {
+    padding: 5.5rem 7%
+}
+
+.kicker {
+    margin: 0 0 .55rem
+}
+
+.section-heading h2,
+.institution-copy h2 {
+    font-family: Georgia, serif;
+    font-size: 2.45rem;
+    color: var(--navy);
+    margin: .25rem 0
+}
+
+.section-heading>p:last-child {
+    color: var(--muted)
+}
+
+.centered {
+    text-align: center
+}
+
+.institution-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 5rem;
+    align-items: center
+}
+
+.institution-copy h2 {
+    font-size: 2.8rem
+}
+
+.institution-copy>p:not(.kicker) {
+    line-height: 1.75;
+    color: #536171
+}
+
+.institution-media {
+    position: relative
+}
+
+.institution-media img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+
+.institution-media ul {
+    list-style: none;
+    margin: -28px 12% 0;
+    padding: 1.2rem 1.5rem;
+    background: white;
+    box-shadow: 0 12px 35px rgba(8, 43, 80, .16);
+    position: relative
+}
+
+.institution-media li {
+    padding: .35rem 0;
+    border-bottom: 1px solid #edf0f3;
+    font-size: .9rem
+}
+
+.institution-media li:last-child {
+    border: 0
+}
+
+.institution-media li:before {
+    content: "✓";
+    color: var(--gold);
+    font-weight: bold;
+    margin-right: .6rem
+}
+
+.button {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: .8rem 1.15rem;
+    font-weight: 700;
+    font-size: .85rem;
+    border: 1px solid var(--blue);
+    margin-top: 1rem
+}
+
+.dark-button {
+    background: var(--navy);
+    border-color: var(--navy)
+}
+
+.vision-mission {
+    background: var(--navy);
+    color: white
+}
+
+.vision-mission .section-heading h2 {
+    color: white
+}
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 3rem auto 1.5rem
+}
+
+.vision-grid article {
+    background: white;
+    color: var(--ink);
+    padding: 2.2rem;
+    border-top: 5px solid var(--gold)
+}
+
+.vision-grid h3 {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    color: var(--navy)
+}
+
+.vision-grid p,
+.vision-grid li {
+    line-height: 1.65
+}
+
+.vision-grid .number {
+    color: var(--gold);
+    font-weight: bold
+}
+
+.mission-card ol {
+    padding-left: 1.2rem
+}
+
+.mission-card li {
+    margin: .8rem 0
+}
+
+.supporting {
+    text-align: center;
+    color: #dce5ef;
+    max-width: 900px;
+    margin: 2.5rem auto 0;
+    line-height: 1.7
+}
+
+.department-intro {
+    max-width: 960px;
+    text-align: center;
+    margin: 1.2rem auto 3rem;
+    line-height: 1.7;
+    color: var(--muted)
+}
+
+.department-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem
+}
+
+.department-grid article {
+    border: 1px solid #dde3e9;
+    padding: 1.5rem;
+    min-height: 230px;
+    position: relative
+}
+
+.department-grid article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(8, 43, 80, .1)
+}
+
+.department-grid span {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 1.5rem
+}
+
+.department-grid h3 {
+    color: var(--navy);
+    font-family: Georgia, serif
+}
+
+.department-grid p {
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.55
+}
+
+.records-note {
+    text-align: center;
+    color: var(--muted);
+    font-style: italic;
+    margin: 2.2rem 0 .5rem
+}
+
+.departments {
+    text-align: center
+}
+
+.facilities {
+    background: var(--paper)
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem
+}
+
+.facility-grid article {
+    background: white;
+    border: 1px solid #e4e8ed;
+    overflow: hidden
+}
+
+.facility-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover
+}
+
+.facility-grid h3,
+.facility-grid p {
+    margin-left: 1.1rem;
+    margin-right: 1.1rem
+}
+
+.facility-grid h3 {
+    color: var(--navy)
+}
+
+.facility-grid p {
+    color: var(--muted);
+    font-size: .85rem;
+    line-height: 1.5
+}
+
+.facility-icon {
+    height: 160px;
+    background: var(--navy);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 3rem
+}
+
+.facilities>.button {
+    display: block;
+    width: max-content;
+    margin: 2.5rem auto 0
+}
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem
+}
+
+.lab-grid article {
+    background: var(--navy);
+    color: white;
+    padding: 2rem;
+    min-height: 210px
+}
+
+.lab-grid span {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 1.5rem
+}
+
+.lab-grid h3 {
+    font-family: Georgia, serif
+}
+
+.lab-grid p {
+    color: #d6e0ea;
+    line-height: 1.55
+}
+
+.lab-support {
+    text-align: center;
+    font-weight: 600;
+    color: var(--navy);
+    margin-top: 2.5rem
+}
+
+.student-life {
+    background: #edf3f7
+}
+
+.life-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem
+}
+
+.life-grid article {
+    background: white;
+    padding: 2rem;
+    border-left: 4px solid var(--gold)
+}
+
+.life-grid h3 {
+    color: var(--navy);
+    font-family: Georgia, serif
+}
+
+.life-grid p {
+    color: var(--muted);
+    line-height: 1.55
+}
+
+.activities-title {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    margin-top: 3rem
+}
+
+.activity-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem
+}
+
+.activity-tags span {
+    background: white;
+    border: 1px solid #dbe3ea;
+    padding: .65rem .85rem;
+    font-size: .85rem
+}
+
+.campus-gallery {
+    text-align: center
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: .8rem
+}
+
+.photo-grid figure {
+    margin: 0;
+    position: relative;
+    overflow: hidden
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.photo-grid figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: .7rem;
+    background: rgba(8, 43, 80, .86);
+    color: white
+}
+
+.campus-gallery>.button {
+    margin-top: 2.5rem
+}
+
+.cta {
+    text-align: center;
+    background: linear-gradient(rgba(8, 43, 80, .94), rgba(8, 43, 80, .94)), url("../assets/images/campus/other-facilities/campus-overview.jpg") center/cover;
+    color: white;
+    padding: 5.5rem 15%
+}
+
+.cta h2 {
+    font-family: Georgia, serif;
+    font-size: 2.7rem
+}
+
+.cta>p:not(.kicker) {
+    max-width: 850px;
+    margin: .8rem auto;
+    line-height: 1.7
+}
+
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: .8rem;
+    flex-wrap: wrap
+}
+
+.cta-actions .button {
+    margin-top: 1.5rem
+}
+
+.button-outline {
+    background: transparent;
+    border-color: white
+}
+
+.cta strong,
+.cta small {
+    display: block
+}
+
+.cta strong {
+    margin-top: 3.5rem;
+    font-family: Georgia, serif
+}
+
+.cta small {
+    color: #b9c9d9;
+    margin-top: .5rem
+}
+
+.site-footer {
+    background: #061e38;
+    color: #d6e0ea
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding: 4rem 7%
+}
+
+.footer-logo {
+    width: 64px
+}
+
+.footer-grid h3 {
+    color: white;
+    font-family: Georgia, serif
+}
+
+.footer-grid a {
+    display: block;
+    color: #d6e0ea;
+    margin: .55rem 0
+}
+
+.footer-grid p {
+    line-height: 1.55
+}
+
+.footer-bottom {
+    border-top: 1px solid #294259;
+    padding: 1.2rem 7%;
+    display: flex;
+    justify-content: space-between;
+    font-size: .82rem
+}
+
+.footer-bottom button {
+    background: none;
+    border: 0;
+    color: white
+}
+
+.dark body {
+    background: #111;
+    color: #ddd
+}
+
+@media(max-width:1050px) {
+    .nav-links a {
+        padding: 0 .55rem;
+        font-size: .78rem
+    }
+
+    .department-grid,
+    .facility-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .institution-grid {
+        gap: 2.5rem
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:760px) {
+    .institution-bar {
+        height: auto;
+        padding: .7rem 4%
+    }
+
+    .brand img {
+        width: 48px;
+        height: 48px
+    }
+
+    .brand-copy strong {
+        font-size: .83rem
+    }
+
+    .brand-copy small {
+        display: none
+    }
+
+    .header-tools {
+        display: none
+    }
+
+    .main-nav {
+        padding: 0 4%
+    }
+
+    .menu-toggle {
+        display: flex;
+        border: 0;
+        background: transparent;
+        flex-direction: column;
+        gap: 4px
+    }
+
+    .menu-toggle span {
+        width: 22px;
+        height: 2px;
+        background: white
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        z-index: 20;
+        left: 0;
+        right: 0;
+        top: 52px;
+        height: auto;
+        background: var(--navy);
+        flex-direction: column
+    }
+
+    .nav-links.open {
+        display: flex
+    }
+
+    .nav-links a {
+        height: 46px
+    }
+
+    .dashboard-button {
+        display: none
+    }
+
+    .page-hero {
+        height: 340px
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem
+    }
+
+    .section {
+        padding: 4rem 6%
+    }
+
+    .institution-grid,
+    .vision-grid,
+    .life-grid,
+    .lab-grid {
+        grid-template-columns: 1fr
+    }
+
+    .institution-media {
+        margin-top: 1rem
+    }
+
+    .department-grid,
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr
+    }
+
+    .footer-bottom {
+        gap: 1rem;
+        flex-direction: column
+    }
+
+    .cta {
+        padding: 4.5rem 6%
+    }
+}
+
+@media(max-width:480px) {
+
+    .department-grid,
+    .facility-grid,
+    .photo-grid {
+        grid-template-columns: 1fr
+    }
+
+    .page-hero {
+        height: 300px
+    }
+
+    .hero-content h1 {
+        font-size: 1.85rem
+    }
+
+    .section-heading h2,
+    .institution-copy h2 {
+        font-size: 2rem
+    }
+
+    .photo-grid {
+        grid-auto-rows: 220px
+    }
+
+    .cta h2 {
+        font-size: 2.1rem
+    }
+
+    .brand-copy strong {
+        max-width: 220px
+    }
+
+    .vision-grid {
+        margin-top: 2rem
+    }
+
+    .vision-grid article {
+        padding: 1.5rem
+    }
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official digital notice board for Government Engineering College, Gopalganj">
+  <title>Notice Board | GEC Gopalganj</title>
+  <link rel="stylesheet" href="css/notices.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="institution-bar">
+      <a class="brand" href="home.html" aria-label="GEC Gopalganj home">
+        <img src="assets/images/college-logo.png" alt="Government Engineering College, Gopalganj logo">
+        <span class="brand-copy">
+          <strong>Government Engineering College, Gopalganj</strong>
+          <small>Department of Science, Technology and Technical Education, Government of Bihar</small>
+        </span>
+      </a>
+      <div class="header-tools" aria-label="Display options">
+        <button class="icon-button" id="decrease-font" type="button" aria-label="Decrease text size">A−</button>
+        <button class="icon-button" id="increase-font" type="button" aria-label="Increase text size">A+</button>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle contrast theme">◐</button>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span><b class="sr-only">Menu</b>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About College</a>
+        <a href="dashboard.html">Student Dashboard</a>
+        <a class="active" href="notices.html" aria-current="page">Notice Board</a>
+        <a href="events.html">Events &amp; Activities</a>
+        <a href="academics.html">Academic Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="intro-inner">
+        <p class="eyebrow">GEC Gopalganj · Digital Campus</p>
+        <h1 id="page-title">College Notice Board</h1>
+        <p class="tagline">Stay Updated. Stay Informed.</p>
+        <p class="intro-copy">Welcome to the official digital notice board of Government Engineering College, Gopalganj. Find the latest academic updates, examination announcements, placement opportunities, technical events and important institutional information in one place.</p>
+      </div>
+    </section>
+
+    <section class="board" id="notice-board" aria-labelledby="browse-title">
+      <div class="board-heading">
+        <div>
+          <p class="kicker">Notice centre</p>
+          <h2 id="browse-title">Browse College Notices</h2>
+        </div>
+        <p class="result-summary" id="result-summary" aria-live="polite">Showing 8 notices</p>
+      </div>
+
+      <div class="filters" aria-label="Notice filters">
+        <label class="search-field" for="notice-search">
+          <span class="sr-only">Search notices by title</span>
+          <span aria-hidden="true">⌕</span>
+          <input id="notice-search" type="search" placeholder="Search notices by title...">
+        </label>
+
+        <div class="filter-row">
+          <fieldset class="category-filter">
+            <legend>Category</legend>
+            <div class="filter-pills" id="category-filters">
+              <button type="button" class="filter-pill active" data-category="All" aria-pressed="true">All Notices <span data-count-category="All">8</span></button>
+              <button type="button" class="filter-pill" data-category="Academic" aria-pressed="false">Academic <span data-count-category="Academic">2</span></button>
+              <button type="button" class="filter-pill" data-category="Examination" aria-pressed="false">Examination <span data-count-category="Examination">1</span></button>
+              <button type="button" class="filter-pill" data-category="Placement" aria-pressed="false">Placement <span data-count-category="Placement">1</span></button>
+              <button type="button" class="filter-pill" data-category="Technical Events" aria-pressed="false">Technical Events <span data-count-category="Technical Events">2</span></button>
+              <button type="button" class="filter-pill" data-category="General Announcements" aria-pressed="false">General Announcements <span data-count-category="General Announcements">2</span></button>
+            </div>
+          </fieldset>
+
+          <fieldset class="priority-filter">
+            <legend>Priority</legend>
+            <select id="priority-filter" aria-label="Filter by priority">
+              <option value="All">All</option>
+              <option value="Important">Important</option>
+              <option value="Normal">Normal</option>
+            </select>
+          </fieldset>
+          <button class="clear-button" id="clear-filters" type="button">Clear All Filters</button>
+        </div>
+      </div>
+
+      <div class="notice-grid" id="notice-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">⌕</div>
+        <h3>No notices found</h3>
+        <p>Try changing your search or filters.</p>
+        <button type="button" id="empty-clear">Clear All Filters</button>
+      </div>
+    </section>
+
+    <section class="notice-detail" id="notice-detail" aria-live="polite" hidden>
+      <button class="back-button" id="back-to-board" type="button">← Back to Notice Board</button>
+      <article class="detail-card">
+        <div class="detail-top">
+          <div>
+            <p class="kicker">Official notice</p>
+            <h2 id="detail-title"></h2>
+          </div>
+          <span class="priority-badge" id="detail-priority"></span>
+        </div>
+        <dl class="detail-meta">
+          <div><dt>Publication date</dt><dd id="detail-date"></dd></div>
+          <div><dt>Category</dt><dd id="detail-category"></dd></div>
+        </dl>
+        <div class="detail-description">
+          <h3>Notice description</h3>
+          <p id="detail-description"></p>
+        </div>
+        <div class="attachment" id="detail-attachment" hidden>
+          <div>
+            <span class="pdf-icon" aria-hidden="true">PDF</span>
+            <div><strong id="attachment-name"></strong><small>Official document attachment</small></div>
+          </div>
+          <a id="attachment-link" href="#" target="_blank" rel="noopener">Download PDF ↓</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="bottom-information" aria-labelledby="bottom-title">
+      <div>
+        <p class="kicker">Stay connected</p>
+        <h2 id="bottom-title">Never Miss an Important Update!</h2>
+        <p>Keep visiting the official college notice board to stay informed about academic activities, examinations, placement opportunities and campus announcements.</p>
+      </div>
+      <div class="closing-mark">
+        <strong>Government Engineering College, Gopalganj</strong>
+        <span>Stay Informed. Stay Connected.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Government Engineering College, Gopalganj</p>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="js/notices.js"></script>
+</body>
+</html>
